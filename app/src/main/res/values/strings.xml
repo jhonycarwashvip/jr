@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Eggdog Cup</string>
+    <string name="subtitle_vintage">¡EDICIÓN RUBBER-HOSE 1930!</string>
+    <string name="title_play">¡A VOLAR!</string>
+    <string name="title_episodes">EPISODIOS</string>
+    <string name="title_heroes">HÉROES</string>
+    <string name="sound_on">AUDIO ON</string>
+    <string name="sound_off">AUDIO OFF</string>
+    <string name="btn_shoot">FUEGO</string>
+    <string name="btn_super">SÚPER</string>
+    <string name="btn_dash">GIRO</string>
+    <string name="btn_pause">Pausa</string>
+    <string name="btn_resume">SEGUIR VOLANDO</string>
+    <string name="btn_restart">REINTENTAR</string>
+    <string name="btn_next_episode">SIGUIENTE EPISODIO</string>
+    <string name="btn_menu">MENÚ PRINCIPAL</string>
+    <string name="cd_pilot">Piloto seleccionado</string>
+    <string name="cd_boss">Jefe del episodio</string>
+    <string name="cd_pause">Pausar juego</string>
+    <string name="cd_sound">Activar o silenciar audio</string>
+    <string name="cd_super">Activar Súper Poder</string>
+    <string name="cd_fire">Disparar arma</string>
+    <string name="cd_dash">Esquiva rápida aérea</string>
+</resources>

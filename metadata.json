@@ -1,0 +1,6 @@
+{
+  "name": "Eggdog Cup",
+  "description": "Shooter aéreo estilo Cuphead 1930s con superhéroes de comida mexicana, 8 episodios, jefes insectos animados, poderes épicos y audio retro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
